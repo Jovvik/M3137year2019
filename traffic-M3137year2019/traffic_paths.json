@@ -1,9 +1,9 @@
 [
   {
-    "path": "/Jovvik/M3137year2019/blob/master/README.md",
-    "title": "/blob/master/README.md",
+    "path": "/Jovvik/M3137year2019",
+    "title": "Overview",
     "count": 4,
-    "uniques": 4
+    "uniques": 3
   },
   {
     "path": "/Jovvik/M3137year2019/blob/pdfs/teorcod/7sem/main.pdf",
@@ -12,10 +12,16 @@
     "uniques": 3
   },
   {
-    "path": "/Jovvik/M3137year2019",
-    "title": "Overview",
+    "path": "/Jovvik/M3137year2019/blob/master/README.md",
+    "title": "/blob/master/README.md",
     "count": 3,
     "uniques": 3
+  },
+  {
+    "path": "/Jovvik/M3137year2019/blob/master/teorcod/7sem/practice/4.ipynb",
+    "title": "/blob/master/teorcod/7sem/practice/4.ipynb",
+    "count": 3,
+    "uniques": 1
   },
   {
     "path": "/Jovvik/M3137year2019/tree/master/analysis",
@@ -50,12 +56,6 @@
   {
     "path": "/Jovvik/M3137year2019/blob/master/probability theory/4sem/1.tex",
     "title": "/blob/master/probability theory/4sem/1.tex",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Jovvik/M3137year2019/issues/11",
-    "title": "/issues/11",
     "count": 1,
     "uniques": 1
   }

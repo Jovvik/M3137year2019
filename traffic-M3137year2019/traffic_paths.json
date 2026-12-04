@@ -42,6 +42,12 @@
     "uniques": 1
   },
   {
+    "path": "/Jovvik/M3137year2019/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Jovvik/M3137year2019/issues/106",
     "title": "/issues/106",
     "count": 1,
@@ -50,12 +56,6 @@
   {
     "path": "/Jovvik/M3137year2019/issues/11",
     "title": "/issues/11",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Jovvik/M3137year2019/issues/113",
-    "title": "/issues/113",
     "count": 1,
     "uniques": 1
   }

@@ -1,11 +1,5 @@
 [
   {
-    "path": "/Jovvik/M3137year2019",
-    "title": "Overview",
-    "count": 3,
-    "uniques": 2
-  },
-  {
     "path": "/Jovvik/M3137year2019/blob/master/teorcod/7sem/practice/4.ipynb",
     "title": "/blob/master/teorcod/7sem/practice/4.ipynb",
     "count": 3,
@@ -18,27 +12,9 @@
     "uniques": 2
   },
   {
-    "path": "/Jovvik/M3137year2019/blob/master/analysis/1sem/1.md",
-    "title": "/blob/master/analysis/1sem/1.md",
+    "path": "/Jovvik/M3137year2019",
+    "title": "Overview",
     "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/Jovvik/M3137year2019/blob/master/analysis/1sem/12.tex",
-    "title": "/blob/master/analysis/1sem/12.tex",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Jovvik/M3137year2019/blob/master/analysis/1sem/3.tex",
-    "title": "/blob/master/analysis/1sem/3.tex",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Jovvik/M3137year2019/blob/master/linear algebra/1sem/main.tex",
-    "title": "/blob/master/linear algebra/1sem/main.tex",
-    "count": 1,
     "uniques": 1
   },
   {
@@ -56,6 +32,30 @@
   {
     "path": "/Jovvik/M3137year2019/issues/1",
     "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Jovvik/M3137year2019/issues/106",
+    "title": "/issues/106",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Jovvik/M3137year2019/issues/11",
+    "title": "/issues/11",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Jovvik/M3137year2019/issues/113",
+    "title": "/issues/113",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Jovvik/M3137year2019/issues/142",
+    "title": "/issues/142",
     "count": 1,
     "uniques": 1
   }

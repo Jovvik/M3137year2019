@@ -6,12 +6,6 @@
     "uniques": 1
   },
   {
-    "path": "/Jovvik/M3137year2019/blob/master/README.md",
-    "title": "/blob/master/README.md",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/Jovvik/M3137year2019",
     "title": "Overview",
     "count": 2,
@@ -56,6 +50,12 @@
   {
     "path": "/Jovvik/M3137year2019/issues/142",
     "title": "/issues/142",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Jovvik/M3137year2019/issues/17",
+    "title": "/issues/17",
     "count": 1,
     "uniques": 1
   }

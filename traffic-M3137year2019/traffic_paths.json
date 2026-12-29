@@ -1,11 +1,5 @@
 [
   {
-    "path": "/Jovvik/M3137year2019/issues",
-    "title": "/issues",
-    "count": 6,
-    "uniques": 5
-  },
-  {
     "path": "/Jovvik/M3137year2019/blob/pdfs/teorcod/7sem/main.pdf",
     "title": "/blob/pdfs/teorcod/7sem/main.pdf",
     "count": 5,
@@ -16,6 +10,12 @@
     "title": "Overview",
     "count": 5,
     "uniques": 3
+  },
+  {
+    "path": "/Jovvik/M3137year2019/issues",
+    "title": "/issues",
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/Jovvik/M3137year2019/tree/master/probability theory/4sem",

@@ -2,8 +2,8 @@
   {
     "path": "/Jovvik/M3137year2019/blob/pdfs/teorcod/7sem/main.pdf",
     "title": "/blob/pdfs/teorcod/7sem/main.pdf",
-    "count": 14,
-    "uniques": 10
+    "count": 16,
+    "uniques": 9
   },
   {
     "path": "/Jovvik/M3137year2019/tree/master/probability theory/4sem",
@@ -14,8 +14,14 @@
   {
     "path": "/Jovvik/M3137year2019",
     "title": "Overview",
+    "count": 3,
+    "uniques": 2
+  },
+  {
+    "path": "/Jovvik/M3137year2019/blob/pdfs/linear algebra/1sem/main.pdf",
+    "title": "/blob/pdfs/linear algebra/1sem/main.pdf",
     "count": 2,
-    "uniques": 1
+    "uniques": 2
   },
   {
     "path": "/Jovvik/M3137year2019/blob/master/analysis/3sem/1.pdf",
@@ -48,14 +54,8 @@
     "uniques": 1
   },
   {
-    "path": "/Jovvik/M3137year2019/blob/pdfs/linear algebra/1sem/main.pdf",
-    "title": "/blob/pdfs/linear algebra/1sem/main.pdf",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Jovvik/M3137year2019/blob/pdfs/probability theory/4sem/practice/2.pdf",
-    "title": "/blob/pdfs/probability theory/4sem/practice/2.pdf",
+    "path": "/Jovvik/M3137year2019/blob/pdfs/analysis/4sem/practice/3.pdf",
+    "title": "/blob/pdfs/analysis/4sem/practice/3.pdf",
     "count": 1,
     "uniques": 1
   }
